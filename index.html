@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>REEM'S BOUTIQUE | ملابس نسائية • أظافر • عدسات • عبايات</title>
+  <meta name="description" content="REEM'S BOUTIQUE — متجر نسائي للملابس والعبايات والأظافر والعدسات">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- شريط علوي -->
+  <div class="topbar">توصيل لجميع مناطق السلطنة  — اطلبي الآن عبر واتساب</div>
+
+  <!-- الهيدر -->
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo">
+        <img src="images/logo.png" alt="REEM'S BOUTIQUE" onerror="this.style.display='none';this.nextElementSibling.style.display='inline'">
+        <span class="logo__text" style="display:none">REEM'S BOUTIQUE</span>
+      </a>
+
+      <nav class="nav" id="nav">
+        <a href="#home">الرئيسية</a>
+        <a href="#products" data-filter-link="clothes">ملابس</a>
+        <a href="#products" data-filter-link="nails">أظافر</a>
+        <a href="#products" data-filter-link="lenses">عدسات</a>
+        <a href="#products" data-filter-link="abaya">عبايات</a>
+        <a href="#contact">تواصلي معنا</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="cartBtn" aria-label="السلة">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="badge" id="cartCount">0</span>
+        </button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="القائمة">
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- الواجهة الرئيسية -->
+  <section class="hero" id="home">
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <span class="pill">كل جديد</span>
+        <h1>أناقتك تبدأ من <span class="accent">هنا</span></h1>
+        <p>ملابس نسائية راقية، أظافر جاهزة بتصاميم مميزة، عبايات بتصاميم حصرية ومميزة وعدسات بألوان طبيعية — كل ما تحتاجينه في مكان واحد.</p>
+        <div class="hero__btns">
+          <a href="#products" class="btn btn--primary">تسوّقي الآن</a>
+          <a href="#categories" class="btn btn--ghost">الأقسام</a>
+        </div>
+      </div>
+      <div class="hero__img img-box">
+        <img src="images/reem.JPG" alt="REEM'S BOUTIQUE" onerror="this.remove()">
+        <span class="img-box__ph"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- الأقسام -->
+  <section class="section" id="categories">
+    <div class="container">
+      <h2 class="section__title">تسوّقي حسب القسم</h2>
+      <div class="cats">
+        <a href="#products" class="cat" data-filter-link="clothes">
+          <div class="cat__img img-box">
+            <img src="images/ملابس.jpg" alt="" onerror="this.remove()">
+            <span class="img-box__ph"></span>
+          </div>
+          <h3>ملابس</h3>
+        </a>
+        <a href="#products" class="cat" data-filter-link="nails">
+          <div class="cat__img img-box">
+            <img src="images/اظافر.jpg" alt="" onerror="this.remove()">
+            <span class="img-box__ph"></span>
+          </div>
+          <h3>أظافر</h3>
+        </a>
+        <a href="#products" class="cat" data-filter-link="lenses">
+          <div class="cat__img img-box">
+            <img src="images/عدسة.jpg" alt="" onerror="this.remove()">
+            <span class="img-box__ph"></span>
+          </div>
+          <h3>عدسات</h3>
+        </a>
+        <a href="#products" class="cat" data-filter-link="abaya">
+          <div class="cat__img img-box">
+            <img src="images/عبايه.jpg" alt="" onerror="this.remove()">
+            <span class="img-box__ph"></span>
+          </div>
+          <h3>عبايات</h3>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- المنتجات -->
+  <section class="section section--soft" id="products">
+    <div class="container">
+      <h2 class="section__title">منتجاتنا</h2>
+
+      <div class="toolbar">
+        <div class="tabs" id="tabs">
+          <button class="tab active" data-filter="all">الكل</button>
+          <button class="tab" data-filter="clothes">ملابس</button>
+          <button class="tab" data-filter="nails">أظافر</button>
+          <button class="tab" data-filter="lenses">عدسات</button>
+          <button class="tab" data-filter="abaya">عبايات</button>
+        </div>
+        <input type="search" id="search" class="search" placeholder="ابحثي عن منتج...">
+      </div>
+
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>لا توجد منتجات مطابقة</p>
+    </div>
+  </section>
+
+  <!-- مميزات -->
+  <section class="section">
+    <div class="container features">
+      <div class="feature"><span></span><h4>توصيل سريع</h4><p>لجميع المناطق</p></div>
+      <div class="feature"><span></span><h4>جودة مضمونة</h4><p>منتجات مختارة بعناية</p></div>
+      <div class="feature"><span></span><h4>طلب سهل</h4><p>عبر واتساب مباشرة</p></div>
+      <div class="feature"><span></span><h4>استبدال</h4><p>حسب سياسة المتجر</p></div>
+    </div>
+  </section>
+
+  <!-- تواصل -->
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div>
+        <h3>REEM'S BOUTIQUE</h3>
+        <p>ملابس • عبايات • أظافر • عدسات</p>
+      </div>
+      <div>
+        <h4>تواصلي معنا</h4>
+        <ul class="links">
+          <li><a href="#" id="waLink" target="_blank" rel="noopener">واتساب</a></li>
+          <li><a href="https://www.instagram.com/reems_boutiqu" target="_blank" rel="noopener">انستقرام</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>روابط</h4>
+        <ul class="links">
+          <li><a href="#home">الرئيسية</a></li>
+          <li><a href="#categories">الأقسام</a></li>
+          <li><a href="#products">المنتجات</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copy">© <span id="year"></span> جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- السلة -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-label="سلة المشتريات">
+    <div class="cart__head">
+      <h3>سلة المشتريات</h3>
+      <button class="icon-btn" id="closeCart" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="cart__items" id="cartItems"></div>
+    <div class="cart__foot">
+      <div class="cart__total"><span>المجموع</span><strong id="cartTotal">0</strong></div>
+      <input type="text" id="custName" class="field" placeholder="الاسم">
+      <input type="text" id="custAddr" class="field" placeholder="العنوان / المنطقة">
+      <button class="btn btn--primary btn--block" id="checkout">إرسال الطلب عبر واتساب</button>
+    </div>
+  </aside>
+
+  <!-- رسالة تنبيه -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
